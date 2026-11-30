@@ -1965,3 +1965,16 @@ h3 { font-size: 24px; margin-bottom: 10px; letter-spacing: -.025em; }
     font-size: 36px;
   }
 }
+
+/* Features grid with real app screens (Curb 1.1) */
+.feature-grid.app-features { grid-template-columns: repeat(3,1fr); }
+.app-features .feature-wide { grid-column: span 2; }
+.app-features .feature-image { height: auto; aspect-ratio: 1600 / 920; }
+@media (min-width: 1181px) { .app-features .feature-wide .feature-image { aspect-ratio: 2400 / 700; } }
+.feature-pro { position: static; display: inline-block; margin-left: 6px; vertical-align: middle; }
+@media (max-width: 1180px) { .feature-grid.app-features { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 900px) {
+  .feature-grid.app-features { grid-template-columns: 1fr; }
+  .app-features .feature-wide { grid-column: auto; }
+}
+.image-placeholder picture { display: contents; }

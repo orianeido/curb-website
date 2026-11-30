@@ -18,7 +18,7 @@
   <meta name="twitter:image" content="https://curb-park.app/images/hero-phone.webp" />
   <link rel="canonical" href="https://curb-park.app/" />
   <link rel="stylesheet" href="css/leaflet.css"/>
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=1.1.2" />
   <link rel="icon" type="image/png" href="favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" type="image/png" href="favicon.ico" sizes="48x48">
   <link rel="manifest" href="manifest.json">
@@ -110,10 +110,10 @@
       },
       {
         "@type": "Question",
-        "name": "Does Curb upload my scan photos?",
+        "name": "What happens to my scan photos?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Scan photos are stored locally on your device and are not uploaded to Curb servers."
+          "text": "To read the sign, the photo is sent securely to our server and analyzed by Google's Gemini AI. It is used only to produce your answer and is not saved on Curb's servers. Your scan history photos stay on your device."
         }
       },
       {
@@ -121,7 +121,7 @@
         "name": "Why does Curb need my location?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Location is used only when you perform a scan, so Curb can understand which local parking rules may apply."
+          "text": "Location helps Curb apply the right local rules and payment apps. It is used only when you scan, and scans still work with location off."
         }
       },
       {
@@ -130,6 +130,22 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Some parking rules depend on vehicle type, resident permits, or disabled permits. A profile helps make the result more relevant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need an account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Sign in with Apple or Google in one tap, so your vehicles, permits, and scan history are saved."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which languages does Curb support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The app is in English and Hebrew. It reads parking signs in many languages, including French, Spanish, German, and Italian."
         }
       }
     ]
@@ -163,7 +179,7 @@
       <div class="hero-copy reveal">
         <p class="eyebrow">Scan & Park</p>
         <h1>Never guess parking again.</h1>
-        <p class="hero-text">Take a photo of a parking sign and get a clear answer instantly — can you park, is it paid, or is it restricted?</p>
+        <p class="hero-text">Take a photo of a parking sign and get a clear answer in seconds: can you park, until when, and what changes next?</p>
         <div class="hero-actions">
           <a class="app-store-badge" href="https://apps.apple.com/us/app/curb-park/id6769830099" target="_blank" rel="noopener">
             <img src="images/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="Download on the App Store" />
@@ -191,7 +207,7 @@
       <div class="steps illustrated-steps">
         <article class="step-card reveal">
           <div class="image-placeholder how-image" aria-hidden="true">
-            <img src="images/how-scan.webp" loading="lazy" alt="Step 1: Scan parking sign" width="200" height="200">
+            <img src="images/how-scan.webp?v=1.1" loading="lazy" alt="Curb camera pointed at a parking sign" width="200" height="200">
           </div>
           <div class="step-number">1</div>
           <h3>Scan Parking Sign</h3>
@@ -200,7 +216,7 @@
 
         <article class="step-card reveal">
           <div class="image-placeholder how-image" aria-hidden="true">
-            <img src="images/how-analyze.webp" loading="lazy" alt="Step 2: Analyze parking rules" width="200" height="200">
+            <img src="images/how-analyze.webp?v=1.1" loading="lazy" alt="Curb reading a parking sign" width="200" height="200">
           </div>
           <div class="step-number">2</div>
           <h3>Analyze Parking Rules</h3>
@@ -209,7 +225,7 @@
 
         <article class="step-card reveal">
           <div class="image-placeholder how-image" aria-hidden="true">
-            <img src="images/how-park.webp" loading="lazy" alt="Step 3: Park with confidence" width="200" height="200">
+            <img src="images/how-park.webp?v=1.1" loading="lazy" alt="Curb result: Allowed, with the next 24 hours" width="200" height="200">
           </div>
           <div class="step-number">3</div>
           <h3>Park with Confidence</h3>
@@ -222,39 +238,43 @@
       <div class="section-title reveal">
         <p class="eyebrow">Features</p>
         <h2>Built for real-world parking decisions.</h2>
+        <p class="section-subtitle">Now with the Next 24 hours timeline, reminders, and faster AI sign reading in Curb 1.1.</p>
       </div>
-      <div class="feature-grid illustrated-features refined-features">
-        <article class="feature-card reveal">
+      <div class="feature-grid illustrated-features refined-features app-features">
+        <article class="feature-card reveal feature-wide">
           <div class="image-placeholder feature-image" aria-hidden="true">
-            <img src="images/feature-result-states.webp" loading="lazy" alt="Clear result states showing allowed, not allowed, and conditional parking options">
-            <span>images/feature-result-states.webp</span>
+            <picture><source media="(min-width: 1181px)" srcset="images/feature-result-states-wide.webp?v=1.1"><img src="images/feature-result-states.webp?v=1.1" loading="lazy" alt="Curb results in the app: Allowed in green and Do Not Park in red"></picture>
           </div>
-          <h3>Clear result states</h3>
-          <p>Allowed, not allowed, or conditional.</p>
+          <h3>Clear answers</h3>
+          <p>Allowed, Conditional, or Do Not Park, checked against the day, the time, and your car and permits.</p>
         </article>
         <article class="feature-card reveal">
           <div class="image-placeholder feature-image" aria-hidden="true">
-            <img src="images/feature-time-aware.webp" loading="lazy" alt="Time-aware parking decisions showing hourly and weekday restrictions">
-            <span>images/feature-time-aware.webp</span>
+            <img src="images/feature-time-aware.webp?v=1.1" loading="lazy" alt="The Next 24 hours timeline in Curb showing no parking, paid, and no parking periods">
           </div>
-          <h3>Time aware</h3>
-          <p>Understands hourly and weekday restrictions.</p>
+          <h3>Next 24 hours</h3>
+          <p>See when parking is free, paid, or forbidden for the rest of the day.</p>
         </article>
         <article class="feature-card reveal">
           <div class="image-placeholder feature-image" aria-hidden="true">
-            <img src="images/feature-vehicle-profile.webp" loading="lazy" alt="Vehicle profile feature allowing users to add car details for improved results">
-            <span>images/feature-vehicle-profile.webp</span>
+            <img src="images/feature-reminders.webp?v=1.1.1" loading="lazy" alt="Curb timeline with a Set a parking reminder button">
           </div>
-          <h3>Vehicle profile</h3>
-          <p>Add your car details to improve results.</p>
+          <h3>Reminders before the rules change <span class="pricing-badge feature-pro">Pro</span></h3>
+          <p>Get a heads-up before paid hours start or your time runs out.</p>
         </article>
         <article class="feature-card reveal">
           <div class="image-placeholder feature-image" aria-hidden="true">
-            <img src="images/feature-travel.webp" loading="lazy" alt="Travel feature providing parking assistance for unfamiliar cities">
-            <span>images/feature-travel.webp</span>
+            <img src="images/feature-pay.webp?v=1.1.1" loading="lazy" alt="Curb buttons: Pay with Pango and Pay with Cello">
           </div>
-          <h3>Made for travel</h3>
-          <p>A simple parking assistant for unfamiliar cities.</p>
+          <h3>Pay in one tap</h3>
+          <p>Open your parking payment app straight from the result.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="image-placeholder feature-image" aria-hidden="true">
+            <img src="images/feature-travel.webp?v=1.1" loading="lazy" alt="A Hebrew parking sign and Curb's answer in English">
+          </div>
+          <h3>Reads signs in any language</h3>
+          <p>Hebrew, French, German, Italian and more, answered in English or Hebrew. Ideal with a rental car.</p>
         </article>
       </div>
     </section>
@@ -308,6 +328,7 @@
             <li><span class="check">✓</span> 5 scans per month</li>
             <li><span class="check">✓</span> 1 vehicle profile</li>
             <li><span class="check">✓</span> Clear allowed / not allowed / conditional results</li>
+            <li><span class="check">✓</span> Next 24 hours timeline</li>
           </ul>
         </article>
 
@@ -322,6 +343,8 @@
           <ul class="pricing-features">
             <li><span class="check">✓</span> Unlimited scans</li>
             <li><span class="check">✓</span> Unlimited vehicle profiles</li>
+            <li><span class="check">✓</span> Reminders before the rules change, with a Pay button</li>
+            <li><span class="check">✓</span> Full scan history, synced across your devices</li>
             <li><span class="check">✓</span> Everything in Free</li>
           </ul>
         </article>
@@ -360,7 +383,7 @@
           <div class="blog-card-body">
             <span class="post-tag tag-announcement">Announcement</span>
             <h3>Curb Parking App Launches Worldwide: Download Now in 11 Countries</h3>
-            <p>We're getting ready to launch Curb's scan-and-park experience. Here's what's coming, and how to get early access.</p>
+            <p>Curb is live on the App Store. Here's what it does, where it works, and how to get started.</p>
             <div class="blog-card-meta">
               <time datetime="2026-07-07">July 7, 2026</time>
               <span>·</span>
@@ -394,7 +417,7 @@
           <div class="blog-card-body">
             <span class="post-tag tag-guide">Parking Guide</span>
             <h3>The Complete France Parking Guide: Rules, Signs & Fines</h3>
-            <p>Master France parking signs, curbs, and zones. Learn blue line parking, disc zones, no parking rules, fines, and avoid costly mistakes.</p>
+            <p>Master France parking signs and zones. Learn blue zones and parking discs, no parking vs no stopping, fines, and avoid costly mistakes.</p>
             <div class="blog-card-meta">
               <time datetime="2026-07-01">July 1, 2026</time>
               <span>·</span>
@@ -440,18 +463,28 @@
         </article>
 
         <article class="faq-card reveal">
-          <h3>Does Curb upload my scan photos?</h3>
-          <p>No. Scan photos are stored locally on your device and are not uploaded to Curb servers.</p>
+          <h3>What happens to my scan photos?</h3>
+          <p>To read the sign, the photo is sent securely to our server and analyzed by Google's Gemini AI. It is used only to produce your answer and is not saved on Curb's servers. Your scan history photos stay on your device.</p>
         </article>
 
         <article class="faq-card reveal">
           <h3>Why does Curb need my location?</h3>
-          <p>Location is used only when you perform a scan, so Curb can understand which local parking rules may apply.</p>
+          <p>Location helps Curb apply the right local rules and payment apps. It is used only when you scan, and scans still work with location off.</p>
         </article>
 
         <article class="faq-card reveal">
           <h3>Why add a vehicle profile?</h3>
           <p>Some parking rules depend on vehicle type, resident permits, or disabled permits. A profile helps make the result more relevant.</p>
+        </article>
+
+        <article class="faq-card reveal">
+          <h3>Do I need an account?</h3>
+          <p>Yes. Sign in with Apple or Google in one tap, so your vehicles, permits, and scan history are saved.</p>
+        </article>
+
+        <article class="faq-card reveal">
+          <h3>Which languages does Curb support?</h3>
+          <p>The app is in English and Hebrew. It reads parking signs in many languages, including French, Spanish, German, and Italian.</p>
         </article>
       </div>
     </section>
@@ -460,7 +493,7 @@
       <div class="waitlist-card reveal">
         <p class="eyebrow">Available now</p>
         <h2>Download Curb on the App Store.</h2>
-        <p>Scan a parking sign and get a clear answer in seconds — free to start, no sign-up required.</p>
+        <p>Scan a parking sign and get a clear answer in seconds. Free to start: 5 scans a month.</p>
         <a class="app-store-badge" href="https://apps.apple.com/us/app/curb-park/id6769830099" target="_blank" rel="noopener">
           <img src="images/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="Download on the App Store" />
         </a>
